@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Starburst or glowing halo behind the tile -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M54,18 C64,18 70,24 82,36 C94,48 90,54 90,64 C90,74 84,80 72,88 C60,96 48,90 38,90 C28,90 20,84 18,72 C16,60 24,48 26,38 C28,28 44,18 54,18 Z"
+        android:fillAlpha="0.15" />
+    <!-- Rounded Outer Tile Card -->
+    <path
+        android:fillColor="#1F1E3D"
+        android:strokeColor="#818CF8"
+        android:strokeWidth="3.5"
+        android:pathData="M30,30 L78,30 A12,12 0,0,1 90,42 L90,66 A12,12 0,0,1 78,78 L30,78 A12,12 0,0,1 18,66 L18,42 A12,12 0,0,1 30,30 Z" />
+    <!-- Glowing Letter 'S' vector representation in center -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M44,42 C44,39 48,37 54,37 C60,37 64,39 64,43 C64,47 60,49 54,51 C46,54 42,56 42,62 C42,68 47,71 54,71 C61,71 66,68 66,63"
+        android:strokeWidth="6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Cute little star emblem in top right corner of the tile -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M78,40 L80,44 L85,44 L81,47 L82,52 L78,49 L74,52 L75,47 L71,44 L76,44 Z" />
+</vector>

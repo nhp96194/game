@@ -1,0 +1,6 @@
+{
+  "name": "Swipe & Spell",
+  "description": "A highly tactile, portrait-mode word puzzle and gravity match-3 hybrid game. Drag adjacent tiles to spell valid words, trigger Fire and Lightning tile explosions, and climb the high score leaderboard!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
